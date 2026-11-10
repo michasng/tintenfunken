@@ -19,7 +19,7 @@ _Avoid_: Table of contents, manifest
 ## Card content
 
 **Category**:
-An aspect of writing that groups Cards; every Card belongs to exactly one, and it determines the Category color of the Card's Visual representation. Currently twelve (Archetyp, Wandlung, Struktur, Trope, Konflikt, Tempo, Weltenbau, Atmosphäre, Perspektive, Szene, Dialog, Thema).
+An aspect of writing that groups Cards; every Card belongs to exactly one, and it determines the Category color of the Card's Visual representation. Currently twelve (Thema, Archetyp, Wandlung, Struktur, Trope, Konflikt, Tempo, Weltenbau, Atmosphäre, Perspektive, Szene, Dialog).
 _Avoid_: Type, tag, genre
 
 **Number**:

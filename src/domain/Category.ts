@@ -1,4 +1,5 @@
 export enum Category {
+  Theme = 'Thema',
   Archetype = 'Archetyp',
   Transformation = 'Wandlung',
   Structure = 'Struktur',
@@ -10,10 +11,10 @@ export enum Category {
   Perspective = 'Perspektive',
   Scene = 'Szene',
   Dialogue = 'Dialog',
-  Theme = 'Thema',
 }
 
 export const CATEGORY_ACCENT_COLORS: Record<Category, string> = {
+  [Category.Theme]: '#95002b',
   [Category.Archetype]: '#8c1a6a',
   [Category.Transformation]: '#6902aa',
   [Category.Structure]: '#5e7495',
@@ -25,5 +26,4 @@ export const CATEGORY_ACCENT_COLORS: Record<Category, string> = {
   [Category.Perspective]: '#d28a09',
   [Category.Scene]: '#815323',
   [Category.Dialogue]: '#c24b03',
-  [Category.Theme]: '#95002b',
 }
