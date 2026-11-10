@@ -16,6 +16,10 @@ Welche drei Aspekte meiner Welt kenne ich detailliert, ohne sie je explizit zu e
 - Dune (Herbert)
 - Hemingways Prosa
 
+### Warnung
+
+Der Eisberg darf hohl sein: Der Leser muss nur glauben, dass unter der Oberfläche mehr liegt. Details und Andeutungen sollten stimmig sein.
+
 ### Passt zu
 
 - [Sprechendes Detail](sprechendes-detail.md)
