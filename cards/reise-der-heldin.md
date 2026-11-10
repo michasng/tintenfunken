@@ -1,14 +1,14 @@
 ## Reise der Heldin
 
-Maureen Murdocks feministisches Gegenstück zur Heldenreise: Ablösung, Identifikation mit dem Maskulinen, Initiation, Abstieg in die Tiefe, spirituelle Hungersnot, Heilung der inneren Spaltung.
+Feministisches Gegenstück zur Heldenreise: Abkehr vom Weiblichen, Hinwendung zum Maskulinen, Prüfungen, scheinbarer Erfolg, Abstieg zur Göttin, Sehnsucht nach dem Weiblichen, Versöhnung mit dem Maskulinen, Vereinigung beider.
 
 ### Funktion
 
-Bietet einen narrativen Rahmen für Geschichten über innere Ganzheit, die Überwindung von Rollenbildern und weibliche Protagonistinnen.
+Für Geschichten über innere Ganzheit und die Überwindung von Rollenbildern. Wo die Heldenreise mit dem äußeren Sieg endet, beginnt hier erst die eigentliche Reise: Der Erfolg erweist sich als hohl.
 
 ### Anwendung
 
-In welchem Moment beginnt meine Protagonistin, die Rüstung abzulegen, die sie sich für eine patriarchale Welt angelegt hat?
+Welchen Teil von sich hat meine Protagonistin für ihren Erfolg geopfert, und wann holt sie ihn zurück?
 
 ### Beispiele
 
@@ -17,8 +17,14 @@ In welchem Moment beginnt meine Protagonistin, die Rüstung abzulegen, die sie s
 - Fleabag
 - Furiosa (Mad Max: Fury Road)
 
+### Warnung
+
+Das Modell beschreibt eine innere Bewegung, kein Geschlecht. Wörtlich genommen reduziert es Figuren auf Klischees von »weiblich« und »männlich«.
+
 ### Passt zu
 
+- [Die Heldenreise](die-heldenreise.md)
+- [Innere vs. äußere Reise](innere-vs-aeussere-reise.md)
 - [Positiver Wandlungsbogen](positiver-wandlungsbogen.md)
 - [Die Wunde](die-wunde.md)
 

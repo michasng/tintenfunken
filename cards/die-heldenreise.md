@@ -1,6 +1,6 @@
 ## Die Heldenreise
 
-Ein universelles 12-stufiges Narrativmuster: von der gewohnten Welt über den Aufbruch und Prüfungen bis zur entscheidenden Konfrontation und Rückkehr mit Gewinn. Es spiegelt psychologische Reifungsprozesse wider.
+Ein universelles Erzählmuster: gewohnte Welt, Ruf des Abenteuers, Weigerung, Begegnung mit dem Mentor, erste Schwelle, Prüfungen, tiefste Höhle, Feuerprobe, Belohnung, Rückweg, Auferstehung, Rückkehr mit dem Elixier.
 
 ### Funktion
 
@@ -19,7 +19,7 @@ Wo steht meine Figur auf der Heldenreise? Welchen Schritt verweigert sie gerade 
 
 ### Warnung
 
-Zu sklavische Anwendung erzeugt vorhersehbare Geschichten. Die Reise ist ein Kompass, kein Kochrezept.
+Streng nach Schema angewandt, wird die Geschichte vorhersehbar. Die Reise ist ein Kompass, kein Kochrezept.
 
 ### Passt zu
 

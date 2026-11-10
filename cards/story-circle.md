@@ -1,10 +1,10 @@
 ## Story Circle
 
-Eine vereinfachte Heldenreise in acht Schritten, die den Zyklus von Komfort, Wunsch, Fremdheit, Erlangung, Bezahlung und Rückkehr beschreibt.
+Eine vereinfachte Heldenreise als Kreis, in dem die Figur verändert an ihren Ausgangspunkt zurückkehrt: Komfortzone, Wunsch, Aufbruch ins Fremde, Anpassung, Erlangung, Preis, Rückkehr, Wandlung.
 
 ### Funktion
 
-Eignet sich besonders für Episodenformate und Kurzgeschichten und macht die emotionale Logik der Heldenreise sehr greifbar.
+Macht die emotionale Logik der Heldenreise greifbar und funktioniert auf jeder Ebene, von der einzelnen Szene über die Episode bis zur ganzen Staffel.
 
 ### Anwendung
 
@@ -15,6 +15,10 @@ Was bringt meine Figur am Ende jedes Kapitels oder jeder Szene verändert zurüc
 - Rick and Morty (Harmon nutzt ihn explizit)
 - Community
 - Breaking Bad
+
+### Warnung
+
+Kehrt die Figur unverändert zurück, dreht sich die Geschichte im Kreis statt ihn zu schließen.
 
 ### Passt zu
 

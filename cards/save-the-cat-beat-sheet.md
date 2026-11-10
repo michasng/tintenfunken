@@ -1,6 +1,6 @@
 ## Save the Cat! Beat Sheet
 
-Ein 15-Punkte-Schema für Drehbücher und Romane mit präzisen Positionen für jeden strukturellen Moment, von der Eröffnung bis zum Finale.
+Ein Schema für Drehbücher und Romane in 15 Beats: Opening Image, Theme Stated, Set-Up, Catalyst, Debate, Break into Two, B Story, Fun and Games, Midpoint, Bad Guys Close In, All Is Lost, Dark Night of the Soul, Break into Three, Finale, Final Image.
 
 ### Funktion
 
@@ -8,7 +8,7 @@ Gibt Autoren eine konkrete Checkliste für Pacing und Struktur und hilft, emotio
 
 ### Anwendung
 
-Habe ich einen »All is Lost«-Moment kurz vor dem Finale, also den tiefsten Punkt, bevor meine Figur die letzte Transformation vollzieht?
+Welcher Beat fehlt in meinem Entwurf oder kommt zu früh? Gibt es früh einen Moment, in dem meine Figur etwas Gutes tut und so die Sympathie des Lesers gewinnt, wie beim namensgebenden Retten der Katze?
 
 ### Beispiele
 
