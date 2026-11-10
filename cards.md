@@ -35,6 +35,14 @@
   - [Die Lüge der Figur](cards/die-luege-der-figur.md)
   - [Kontrastfigur (Foil)](cards/kontrastfigur.md)
   - [Innere vs. äußere Reise](cards/innere-vs-aeussere-reise.md)
+- Konflikt
+  - [Figur vs. sich selbst](cards/figur-vs-sich-selbst.md)
+  - [Figur vs. Figur](cards/figur-vs-figur.md)
+  - [Figur vs. Gesellschaft](cards/figur-vs-gesellschaft.md)
+  - [Figur vs. Natur](cards/figur-vs-natur.md)
+  - [Figur vs. Technologie](cards/figur-vs-technologie.md)
+  - [Figur vs. Übernatürliches](cards/figur-vs-uebernatuerliches.md)
+  - [Figur vs. Schicksal](cards/figur-vs-schicksal.md)
 - Struktur
   - [Die Heldenreise](cards/die-heldenreise.md)
   - [3-Akt-Struktur](cards/3-akt-struktur.md)
@@ -61,14 +69,6 @@
   - [Poetische Gerechtigkeit](cards/poetische-gerechtigkeit.md)
   - [Der widerwillige Held](cards/der-widerwillige-held.md)
   - [Geheime Identität](cards/geheime-identitaet.md)
-- Konflikt
-  - [Figur vs. sich selbst](cards/figur-vs-sich-selbst.md)
-  - [Figur vs. Figur](cards/figur-vs-figur.md)
-  - [Figur vs. Gesellschaft](cards/figur-vs-gesellschaft.md)
-  - [Figur vs. Natur](cards/figur-vs-natur.md)
-  - [Figur vs. Technologie](cards/figur-vs-technologie.md)
-  - [Figur vs. Übernatürliches](cards/figur-vs-uebernatuerliches.md)
-  - [Figur vs. Schicksal](cards/figur-vs-schicksal.md)
 - Tempo
   - [In Medias Res](cards/in-medias-res.md)
   - [Zeitdruck (Ticking Clock)](cards/zeitdruck.md)
