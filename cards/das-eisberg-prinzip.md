@@ -8,7 +8,7 @@ Gibt dem Text Tiefe und Glaubwürdigkeit, weil Figuren und Umgebungen organisch 
 
 ### Anwendung
 
-Welche drei Aspekte meiner Welt kenne ich detailliert, ohne sie je explizit zu erklären, etwa Geschichte, Mythologie oder Alltagskultur? Wie schimmern sie in Dialogen und Handlungen durch?
+Welche Aspekte meiner Welt kenne ich detailliert, ohne sie je explizit zu erklären, etwa Geschichte, Mythologie oder Alltagskultur? Wie schimmern sie in Dialogen und Handlungen durch?
 
 ### Beispiele
 

@@ -8,7 +8,7 @@ Schafft den emotionalen Kontext, in dem der Leser die Handlung erlebt. Stimmung 
 
 ### Anwendung
 
-Welche drei spezifischen Sinneseindrücke (Klang, Geruch, Licht) kann ich einbauen, um die gewünschte Stimmung dieser Szene herzustellen?
+Welche Stimmung soll diese Szene erzeugen? Welche Details (Klang, Geruch, Licht) tragen sie, welche stören sie?
 
 ### Beispiele
 

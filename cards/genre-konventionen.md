@@ -4,11 +4,11 @@ Jedes Genre bringt implizite Lesererwartungen mit: bestimmte Figuren, Konflikte,
 
 ### Funktion
 
-Wer Konventionen bewusst bedient, erfüllt die Erwartungen des Lesers. Wer sie bewusst bricht, erzeugt Überraschung und Bedeutung.
+Konventionen geben dem Leser Orientierung und wecken Erwartungen, die die Geschichte einlösen oder gezielt unterlaufen kann.
 
 ### Anwendung
 
-Welche drei Konventionen meines Genres erwartet der Leser? Welche davon breche ich bewusst, welche erfülle ich?
+Welche Konventionen meines Genres erwartet der Leser? Welche davon erfülle ich, welche breche ich bewusst?
 
 ### Beispiele
 

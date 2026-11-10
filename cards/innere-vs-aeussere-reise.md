@@ -1,6 +1,6 @@
 ## Innere vs. äußere Reise
 
-Jede Geschichte erzählt gleichzeitig eine äußere Handlung (Plot) und eine innere Reise (Charakterwandlung). Beide Ebenen müssen sich gegenseitig bedingen.
+Jede Geschichte erzählt gleichzeitig eine äußere Handlung (Plot) und eine innere Charakterwandlung. Beide Ebenen bedingen sich gegenseitig.
 
 ### Funktion
 
@@ -13,6 +13,7 @@ Wie löst die Auflösung des äußeren Konflikts gleichzeitig die innere Wandlun
 ### Beispiele
 
 - Frodo vernichtet den Ring (äußere Reise) und verliert seine Unschuld und Heimat für immer (innere Reise, The Lord of the Rings)
+- Marlin sucht seinen Sohn (äußere Reise) und lernt, ihn loszulassen (innere Reise, Finding Nemo)
 
 ### Passt zu
 

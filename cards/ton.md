@@ -1,10 +1,10 @@
 ## Ton
 
-Die Haltung des Autors (ausgedrückt durch die Erzählstimme) gegenüber dem Material: ironisch, ernst, humorvoll, distanziert, mitfühlend.
+Die Haltung der Erzählstimme gegenüber dem Material: ironisch, ernst, humorvoll, distanziert, mitfühlend. Er entsteht aus Wortwahl, Satzbau und dem, was die Stimme betont oder auslässt.
 
 ### Funktion
 
-Definiert das Genre-Versprechen und steuert, wie der Leser Ereignisse wertet. Inkonsistenter Ton zerstört die Leser-Immersion.
+Prägt das Genre-Versprechen und steuert, wie der Leser Ereignisse wertet. Dasselbe Ereignis kann tragisch, absurd oder beiläufig erzählt werden und bedeutet jedes Mal etwas anderes.
 
 ### Anwendung
 
@@ -12,9 +12,9 @@ Was ist die eine Haltung, die meine Erzählstimme gegenüber der Geschichte einn
 
 ### Beispiele
 
-- Grimmiger Realismus bei Cormac McCarthy
-- zarte Ironie bei Jane Austen
-- bitterer Sarkasmus in Catch-22 (Heller)
+- Nüchterne Distanz zu extremer Gewalt (Blood Meridian)
+- Spott über den Heiratsmarkt (Pride and Prejudice)
+- Komik im Krieg (Catch-22)
 
 ### Warnung
 

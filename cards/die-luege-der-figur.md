@@ -14,7 +14,7 @@ Formuliere die Lüge deiner Figur als konkreten Satz. Wie formt sie jede ihrer E
 
 - »Keine echte Verbindung ist möglich« (Her)
 - »Schwäche ist Schande« (Thor – Marvel)
-- traumatisierte Überlebende in nahezu allen Psychodramen
+- »Wer mir nahekommt, verlässt mich« (Good Will Hunting)
 
 ### Passt zu
 

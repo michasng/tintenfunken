@@ -1,6 +1,6 @@
 ## Sinneseindrücke
 
-Die bewusste Nutzung aller fünf Sinne, nicht nur des Sehens, zur Beschreibung von Setting, Figuren und Ereignissen.
+Die bewusste Nutzung verschiedener Sinne, nicht nur des Sehens, zur Beschreibung von Setting, Figuren und Ereignissen.
 
 ### Funktion
 
@@ -21,6 +21,7 @@ Erzwungene Sinneseindrücke, die nicht zur Szene passen, wirken dekorativ statt 
 
 ### Passt zu
 
+- [Stimmung](stimmung.md)
 - [Setting als Charakter](setting-als-charakter.md)
 - [Tiefer personaler Erzähler (Deep POV)](tiefer-personaler-erzaehler.md)
 

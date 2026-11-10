@@ -8,14 +8,14 @@ Macht die Welt lebendig und bedeutungsgeladen. Das Setting schließt das Zeitkol
 
 ### Anwendung
 
-Welche drei konsistenten Eigenschaften hat mein Schauplatz? Wie verändert er sich, wenn sich die emotionale Lage meiner Figur verändert?
+Welche konsistenten Eigenschaften machen meinen Schauplatz unverwechselbar? Wie verändert er sich, wenn sich die emotionale Lage meiner Figur verändert?
 
 ### Beispiele
 
-- Manderley in Rebecca (Du Maurier)
+- Manderley (Rebecca)
 - Hogwarts (Harry Potter)
-- The Haunting of Hill House (Shirley Jackson)
-- Gotham City
+- Hill House (The Haunting of Hill House)
+- Gotham City (Batman)
 
 ### Passt zu
 
