@@ -21,7 +21,7 @@ export const CATEGORY_ACCENT_COLORS: Record<Category, string> = {
   [Category.Trope]: '#2153be',
   [Category.Conflict]: '#077cad',
   [Category.Pace]: '#028389',
-  [Category.WorldBuilding]: '#0f5c31',
+  [Category.WorldBuilding]: '#0e522b',
   [Category.Atmosphere]: '#038a3e',
   [Category.Perspective]: '#d28a09',
   [Category.Scene]: '#815323',
