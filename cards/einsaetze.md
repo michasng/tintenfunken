@@ -12,13 +12,13 @@ Was steht für meine Figur auf dem Spiel? Hat der Leser verstanden, warum genau 
 
 ### Beispiele
 
-- Frodos Seele vs. der Ring (The Lord of the Rings)
-- Rockys Würde vs. der Kampf (Rocky)
-- Atticus' Integrität vs. die Gemeinschaft (To Kill a Mockingbird)
+- Frodos Seele beim Tragen des Rings (The Lord of the Rings)
+- Rockys Würde im Kampf (Rocky)
+- Atticus' Ansehen im Prozess (To Kill a Mockingbird)
 
 ### Warnung
 
-Einsätze, die sich im Verlauf der Geschichte nicht steigern, verlieren ihre Wirkung.
+Einsätze, die nur größer werden (erst die Stadt, dann die Welt), stumpfen ab. Ein persönlicher Verlust wirkt stärker.
 
 ### Passt zu
 
