@@ -12,9 +12,9 @@ Welche Entscheidung hat meine Kontrastfigur getroffen, die mein Protagonist nich
 
 ### Beispiele
 
-- Draco Malfoy als Foil zu Harry Potter
-- Laertes als Foil zu Hamlet
-- Gaston als Foil zu Beast (Beauty and the Beast)
+- Draco Malfoy zu Harry Potter
+- Laertes zu Hamlet
+- Gaston zu Beast (Beauty and the Beast)
 
 ### Passt zu
 
