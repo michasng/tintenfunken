@@ -31,4 +31,4 @@ Banter in Momenten hoher Spannung kann die Fallhöhe untergraben. Wer im Ernst w
 
 ### Bild
 
-![two swords clashing, sparks at the point of contact](../public/artworks/verbaler-schlagabtausch.png)
+![two people about to fight](../public/artworks/verbaler-schlagabtausch.png)
