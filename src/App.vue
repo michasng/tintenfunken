@@ -10,7 +10,9 @@ import { IconName } from '@/components/primitives/IconName'
 import NavTab from '@/components/primitives/NavTab.vue'
 import NavTabGroup from '@/components/primitives/NavTabGroup.vue'
 import SelectField from '@/components/primitives/SelectField.vue'
+import ToggleButton from '@/components/primitives/ToggleButton.vue'
 import { useDeck } from '@/composables/useDeck'
+import { useOverviewSide } from '@/composables/useOverviewSide'
 import { PRINT_SETTINGS_KEY } from '@/composables/usePrintSettings'
 import { DuplexMode } from '@/domain/DuplexMode'
 import { FIRST_CARD_NUMBER } from '@/domain/Card'
@@ -29,6 +31,7 @@ const NAVIGATION_ITEMS = [
 const deck = useDeck()
 const route = useRoute()
 const router = useRouter()
+const { backsShown } = useOverviewSide()
 
 const showCard = (cardNumber: number) => router.push(toRouteLocation(AppView.Preview, cardNumber))
 
@@ -65,6 +68,9 @@ const flipEdgeOptions = [
       </NavTabGroup>
       <div v-if="route.name === AppView.Preview" class="min-w-0 flex-1">
         <CardSearch :deck="deck" @select="showCard" />
+      </div>
+      <div v-if="route.name === AppView.Overview" class="ml-auto">
+        <ToggleButton v-model="backsShown">Umdrehen</ToggleButton>
       </div>
       <template v-if="route.name === AppView.Print">
         <SelectField v-model="duplexMode" label="Duplex" :options="duplexOptions" />

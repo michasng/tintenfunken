@@ -2,10 +2,12 @@
 import { RouterLink } from 'vue-router'
 import CardMiniature from '@/components/CardMiniature.vue'
 import { useDeck } from '@/composables/useDeck'
+import { useOverviewSide } from '@/composables/useOverviewSide'
 import { AppView } from '@/router/AppView'
 import { toRouteLocation } from '@/router/toRouteLocation'
 
 const deck = useDeck()
+const { side } = useOverviewSide()
 </script>
 
 <template>
@@ -17,7 +19,7 @@ const deck = useDeck()
           :aria-label="card.title"
           class="block rounded-[1.2mm] transition duration-100 hover:-translate-y-2 hover:scale-105 hover:shadow-[0_12px_28px_rgba(0,0,0,.6)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
         >
-          <CardMiniature :card="card" />
+          <CardMiniature :card="card" :side="side" />
         </RouterLink>
       </li>
     </ul>

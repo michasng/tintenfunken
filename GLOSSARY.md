@@ -82,7 +82,7 @@ How content is arranged on a Visual representation.
 How Visual representations are arranged on the A4 sheets for printing.
 
 **Overview** (German: _Übersicht_):
-The view that shows the whole Deck at a glance, each Card as a miniature of its Front in Index order; selecting one opens it in the Preview.
+The view that shows the whole Deck at a glance, each Card as a miniature of its Front in Index order, or of its Back when the Overview is flipped; selecting one opens it in the Preview.
 _Avoid_: Gallery, grid, index (Index is the `cards.md` file)
 
 **Preview** (German: _Vorschau_):
