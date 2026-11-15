@@ -4,11 +4,11 @@ Ein allwissender Erzähler außerhalb der Geschichte, der Zugang zu allen Figure
 
 ### Funktion
 
-Ermöglicht epische Geschichten mit vielen Figuren, Zeitsprünge und Ironie durch Kommentar-Distanz. Gibt dem Autor größte Flexibilität.
+Ermöglicht epische Geschichten mit vielen Figuren, Zeitsprünge und Ironie durch Kommentar-Distanz. Gibt dir größte Flexibilität.
 
 ### Anwendung
 
-Wo nutzt mein Erzähler die Distanz zum Kommentieren? Wo sollte er eintauchen, um die Figur näher an den Leser zu bringen?
+Wo nutzt mein Erzähler die Distanz zum Kommentieren? Wo sollte er eintauchen, um die Figur den Lesenden näherzubringen?
 
 ### Beispiele
 

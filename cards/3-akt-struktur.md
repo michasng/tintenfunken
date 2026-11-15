@@ -4,7 +4,7 @@ Die Geschichte gliedert sich in Exposition, Konfrontation und Auflösung, getren
 
 ### Funktion
 
-Erzeugt einen klaren Rhythmus aus Aufbau, Eskalation und Auflösung, der die Erwartungen des Lesers intuitiv lenkt.
+Erzeugt einen klaren Rhythmus aus Aufbau, Eskalation und Auflösung, der die Erwartungen der Lesenden intuitiv lenkt.
 
 ### Anwendung
 

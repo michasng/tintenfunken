@@ -1,6 +1,6 @@
 ## Enthüllung
 
-Der Moment, in dem eine Figur eine verborgene Wahrheit erkennt und ihre Lage dadurch neu begreift. Oft kennt der Leser die Wahrheit bereits und wartet gespannt auf die Reaktion der Figur.
+Der Moment, in dem eine Figur eine verborgene Wahrheit erkennt und ihre Lage dadurch neu begreift. Oft kennen Lesende die Wahrheit bereits und warten gespannt auf die Reaktion der Figur.
 
 ### Funktion
 
@@ -8,7 +8,7 @@ Verwandelt Wissen in Drama: Die Erkenntnis zwingt die Figur zu einer Reaktion un
 
 ### Anwendung
 
-Wer erfährt die Wahrheit, und weiß der Leser sie schon? Wann, vor wem und auf welchem Weg kommt sie ans Licht, und wie verändert sie das Handeln der Figur?
+Wer erfährt die Wahrheit, und wissen Lesende sie schon? Wann, vor wem und auf welchem Weg kommt sie ans Licht, und wie verändert sie das Handeln der Figur?
 
 ### Beispiele
 

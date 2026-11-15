@@ -4,7 +4,7 @@ Eine meist junge Figur wächst durch prägende Erfahrungen aus der Kindheit oder
 
 ### Funktion
 
-Bindet den Leser über vertraute Erfahrungen wie Verlust, Identitätssuche und ersten Schmerz stark an die Figur.
+Bindet Lesende über vertraute Erfahrungen wie Verlust, Identitätssuche und ersten Schmerz stark an die Figur.
 
 ### Anwendung
 

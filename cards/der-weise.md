@@ -1,10 +1,10 @@
 ## Der Weise
 
-Eine Figur, die durch lange Beobachtung tiefes Verständnis von Wahrheit und Bedeutung erlangt hat. Im Gegensatz zum Mentor sucht er nicht aktiv Schüler, sondern verkörpert Erkenntnis.
+Eine Figur, die durch lange Beobachtung tiefes Verständnis von Wahrheit und Bedeutung erlangt hat. Im Gegensatz zum Mentor sucht sie nicht aktiv Schüler, sondern verkörpert Erkenntnis.
 
 ### Funktion
 
-Verankert das Thema der Geschichte und liefert Perspektive auf die Handlung, ohne direkt einzugreifen. Sein Wissen relativiert die unmittelbaren Konflikte.
+Verankert das Thema der Geschichte und liefert Perspektive auf die Handlung, ohne direkt einzugreifen. Ihr Wissen relativiert die unmittelbaren Konflikte.
 
 ### Anwendung
 

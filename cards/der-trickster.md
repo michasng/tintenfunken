@@ -1,6 +1,6 @@
 ## Der Trickster
 
-Eine Figur, die durch Humor, List und regelwidriges Denken Konventionen bricht. Er steht außerhalb der sozialen Ordnung und hinterfragt sie.
+Eine Figur, die durch Humor, List und regelwidriges Denken Konventionen bricht. Sie steht außerhalb der sozialen Ordnung und hinterfragt sie.
 
 ### Funktion
 

@@ -4,7 +4,7 @@ Die Haltung der Erzählstimme gegenüber dem Material: ironisch, ernst, humorvol
 
 ### Funktion
 
-Prägt das Genre-Versprechen und steuert, wie der Leser Ereignisse wertet. Dasselbe Ereignis kann tragisch, absurd oder beiläufig erzählt werden und bedeutet jedes Mal etwas anderes.
+Prägt das Genre-Versprechen und steuert, wie das Publikum Ereignisse wertet. Dasselbe Ereignis kann tragisch, absurd oder beiläufig erzählt werden und bedeutet jedes Mal etwas anderes.
 
 ### Anwendung
 

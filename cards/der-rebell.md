@@ -1,6 +1,6 @@
 ## Der Rebell
 
-Eine Figur, die sich gegen etablierte Normen, Autoritäten oder Systeme auflehnt. Er verkörpert den Wunsch nach Autonomie und Wandel.
+Eine Figur, die sich gegen etablierte Normen, Autoritäten oder Systeme auflehnt. Sie verkörpert den Wunsch nach Autonomie und Wandel.
 
 ### Funktion
 

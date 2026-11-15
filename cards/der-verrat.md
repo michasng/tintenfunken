@@ -4,11 +4,11 @@ Eine vertraute Figur entpuppt sich als Feind oder handelt gegen die Interessen d
 
 ### Funktion
 
-Erzeugt maximale emotionale Wirkung, weil er persönlich ist. Erschüttert die Erwartungen des Lesers und öffnet neue Konfliktstränge.
+Erzeugt maximale emotionale Wirkung, weil er persönlich ist. Erschüttert die Erwartungen der Lesenden und öffnet neue Konfliktstränge.
 
 ### Anwendung
 
-Welche Figur hat der Leser am meisten ins Vertrauen gezogen? Wie habe ich diese Erwartung aufgebaut, um sie zu brechen?
+Welche Figur haben Lesende am meisten ins Vertrauen gezogen? Wie habe ich diese Erwartung aufgebaut, um sie zu brechen?
 
 ### Beispiele
 

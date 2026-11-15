@@ -4,7 +4,7 @@ Eine Figur oder Kraft, die den Zugang zu einer neuen Welt, Stufe oder Informatio
 
 ### Funktion
 
-Markiert narrative Übergänge, erhöht die Einsätze vor Schlüsselmomenten und zeigt dem Leser, dass der Held sich bewähren muss.
+Markiert narrative Übergänge, erhöht die Einsätze vor Schlüsselmomenten und zeigt den Lesenden, dass der Held sich bewähren muss.
 
 ### Anwendung
 

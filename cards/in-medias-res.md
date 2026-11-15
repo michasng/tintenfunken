@@ -1,10 +1,10 @@
 ## In Medias Res
 
-Die Geschichte beginnt mitten in der Handlung, ohne lange Exposition. Der Leser wird direkt in einen Moment geworfen und erschließt den Kontext aus der Handlung heraus.
+Die Geschichte beginnt mitten in der Handlung, ohne lange Exposition. Lesende werden direkt in einen Moment geworfen und erschließen den Kontext aus der Handlung heraus.
 
 ### Funktion
 
-Erzeugt sofortigen Sog, vermeidet langsame Starts und zwingt den Leser durch Neugier in die Geschichte.
+Erzeugt sofortigen Sog, vermeidet langsame Starts und zwingt Lesende durch Neugier in die Geschichte.
 
 ### Anwendung
 
@@ -18,7 +18,7 @@ Was ist der spannendste oder aufschlussreichste Moment, mit dem ich meine Geschi
 
 ### Warnung
 
-Zu wenig Orientierung zu Beginn kann den Leser verwirren statt fesseln.
+Zu wenig Orientierung zu Beginn kann Lesende verwirren statt fesseln.
 
 ### Passt zu
 

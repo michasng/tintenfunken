@@ -4,7 +4,7 @@ Eine grundlegende Charakterschwäche, Blindheit oder Überheblichkeit einer Figu
 
 ### Funktion
 
-Macht Tragödie unvermeidlich und erhöht die moralische Tiefe der Geschichte. Der Leser sieht das Scheitern kommen, weil er die Schwäche versteht.
+Macht Tragödie unvermeidlich und erhöht die moralische Tiefe der Geschichte. Lesende sehen das Scheitern kommen, weil sie die Schwäche verstehen.
 
 ### Anwendung
 

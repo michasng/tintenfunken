@@ -3,6 +3,15 @@
 Vue 3 + Vite + TypeScript SPA.
 Package manager: **pnpm**.
 
+## Writing Cards
+
+- Use gender-neutral German alternatives for "der Autor" and "der Leser"
+  - Phrase neutrally: "Lesende", "das Publikum", "beim Lesen", "man"
+  - Instead of "der Autor", address the writer as "du" or phrase around the action ("beim Schreiben", "der Text")
+- Refer to roles generically as "die Figur"
+- Exception: keep technical terms, archetypes, tropes and roles unchanged, including their pronouns (e.g. "der allwissende Erzähler", "der Protagonist", "der Gegner", "der Held", "der Underdog")
+- Do not use gender stars, Binnen-I, or paired forms ("Leserinnen und Leser")
+
 ## Coding Principles
 
 Always consider these principles.

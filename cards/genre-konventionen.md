@@ -1,14 +1,14 @@
 ## Genre-Konventionen
 
-Jedes Genre bringt implizite Lesererwartungen mit: bestimmte Figuren, Konflikte, Stimmungen und Auflösungstypen. Diese Konventionen sind der Leservertrag.
+Jedes Genre bringt implizite Erwartungen des Publikums mit: bestimmte Figuren, Konflikte, Stimmungen und Auflösungstypen. Diese Konventionen sind der Leservertrag.
 
 ### Funktion
 
-Konventionen geben dem Leser Orientierung und wecken Erwartungen, die die Geschichte einlösen oder gezielt unterlaufen kann.
+Konventionen geben Lesenden Orientierung und wecken Erwartungen, die die Geschichte einlösen oder gezielt unterlaufen kann.
 
 ### Anwendung
 
-Welche Konventionen meines Genres erwartet der Leser? Welche davon erfülle ich, welche breche ich bewusst?
+Welche Konventionen meines Genres erwarten Lesende? Welche davon erfülle ich, welche breche ich bewusst?
 
 ### Beispiele
 

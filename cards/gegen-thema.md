@@ -8,7 +8,7 @@ Verhindert Vereinfachung und einen belehrenden Ton und zeigt, dass die Geschicht
 
 ### Anwendung
 
-Wer in meiner Geschichte vertritt am überzeugendsten die entgegengesetzte Position zum Thema? Warum ist er nicht leicht zu widerlegen?
+Welche Figur in meiner Geschichte vertritt am überzeugendsten die entgegengesetzte Position zum Thema? Warum ist sie nicht leicht zu widerlegen?
 
 ### Beispiele
 

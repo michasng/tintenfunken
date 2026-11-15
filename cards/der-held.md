@@ -1,10 +1,10 @@
 ## Der Held
 
-Die Figur im Zentrum der Geschichte, die im Lauf der Ereignisse eine innere Wandlung durchläuft. Er verkörpert das Streben des Lesers nach Bedeutung und Selbstüberwindung.
+Die Figur im Zentrum der Geschichte, die im Lauf der Ereignisse eine innere Wandlung durchläuft. Sie verkörpert das Streben des Publikums nach Bedeutung und Selbstüberwindung.
 
 ### Funktion
 
-Gibt dem Leser eine Figur zum Mitfühlen und treibt die Handlung durch aktive Entscheidungen voran. Seine Schwächen erzeugen den Konflikt, seine Entwicklung die emotionale Belohnung.
+Gibt Lesenden eine Figur zum Mitfühlen und treibt die Handlung durch aktive Entscheidungen voran. Die Schwächen der Figur erzeugen den Konflikt, ihre Entwicklung die emotionale Belohnung.
 
 ### Anwendung
 
@@ -18,7 +18,7 @@ Was will meine Figur bewusst, und was braucht sie wirklich? Wo weichen diese bei
 
 ### Warnung
 
-Ein Held ohne echte Fehler oder Schwächen bleibt unnahbar. Der Leser investiert emotional nicht in ihn.
+Ein Held ohne echte Fehler oder Schwächen bleibt unnahbar. Lesende investieren emotional nicht in ihn.
 
 ### Passt zu
 

@@ -1,10 +1,10 @@
 ## Stimmung
 
-Die emotionale Atmosphäre, die eine Szene oder das gesamte Werk beim Leser erzeugt, etwa Unbehagen, Melancholie, Aufregung oder Geborgenheit.
+Die emotionale Atmosphäre, die eine Szene oder das gesamte Werk beim Publikum erzeugt, etwa Unbehagen, Melancholie, Aufregung oder Geborgenheit.
 
 ### Funktion
 
-Schafft den emotionalen Kontext, in dem der Leser die Handlung erlebt. Stimmung entsteht durch die Summe aller Stilmittel.
+Schafft den emotionalen Kontext, in dem Lesende die Handlung erleben. Stimmung entsteht durch die Summe aller Stilmittel.
 
 ### Anwendung
 

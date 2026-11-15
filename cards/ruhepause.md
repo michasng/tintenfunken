@@ -4,11 +4,11 @@ Eine Szene oder ein Kapitel, das nach intensiver Spannung emotionale Entlastung 
 
 ### Funktion
 
-Steuert das Pacing und verhindert, dass Dauerspannung den Leser abstumpft. Macht die nächste Eskalation wirksamer.
+Steuert das Pacing und verhindert, dass Dauerspannung das Publikum abstumpft. Macht die nächste Eskalation wirksamer.
 
 ### Anwendung
 
-Welcher Moment nach einer Klimax-Szene ermöglicht es meinen Figuren und dem Leser, kurz zu atmen? Was kann diese Pause trotzdem für den Plot leisten?
+Welcher Moment nach einer Klimax-Szene ermöglicht es meinen Figuren und dem Publikum, kurz zu atmen? Was kann diese Pause trotzdem für den Plot leisten?
 
 ### Beispiele
 

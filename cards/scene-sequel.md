@@ -4,7 +4,7 @@ Auf jede Szene (Scene) aus Ziel, Konflikt und Desaster folgt eine Reaktionsphase
 
 ### Funktion
 
-Gibt Lesern Zeit zur emotionalen Verarbeitung und verankert jede Szene in der inneren Logik der Figur, bevor sie wieder handelt. Als Try-Fail-Zyklus über mehrere Szenen entsteht eine eskalierende Folge aus Scheitern und neuer Entscheidung.
+Gibt Lesenden Zeit zur emotionalen Verarbeitung und verankert jede Szene in der inneren Logik der Figur, bevor sie wieder handelt. Als Try-Fail-Zyklus über mehrere Szenen entsteht eine eskalierende Folge aus Scheitern und neuer Entscheidung.
 
 ### Anwendung
 

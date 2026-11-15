@@ -4,7 +4,7 @@ Figuren erhalten am Ende der Geschichte das, was sie durch ihre Handlungen verdi
 
 ### Funktion
 
-Gibt dem Leser Genugtuung und unterstreicht das moralische Weltbild der Geschichte. Fehlt sie bewusst, entsteht Tragödie oder Sozialkritik.
+Gibt Lesenden Genugtuung und unterstreicht das moralische Weltbild der Geschichte. Fehlt sie bewusst, entsteht Tragödie oder Sozialkritik.
 
 ### Anwendung
 

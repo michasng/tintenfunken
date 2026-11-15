@@ -4,7 +4,7 @@ Ein präziser Satz, der das Thema als kausale Formel ausdrückt: »[Laster] füh
 
 ### Funktion
 
-Gibt dem Autor einen Test für jede Szene: Trägt diese Szene zur moralischen Prämisse bei? Verhindert thematische Inkohärenz.
+Gibt dir einen Test für jede Szene: Trägt diese Szene zur moralischen Prämisse bei? Verhindert thematische Inkohärenz.
 
 ### Anwendung
 

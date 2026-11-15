@@ -4,7 +4,7 @@ Eine Figur beginnt mit einer falschen Überzeugung oder Schwäche und wächst du
 
 ### Funktion
 
-Wirkt emotional am stärksten, weil der Leser die innere Reise ebenso verfolgt wie die äußere. Im Bogen zeigt sich das Thema der Geschichte.
+Wirkt emotional am stärksten, weil Lesende die innere Reise ebenso verfolgen wie die äußere. Im Bogen zeigt sich das Thema der Geschichte.
 
 ### Anwendung
 

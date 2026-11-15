@@ -4,7 +4,7 @@ Spannung, Konflikte oder Beziehungen entwickeln sich über einen langen Zeitraum
 
 ### Funktion
 
-Bindet den Leser stark, weil er lange auf die Auflösung wartet. Besonders wirksam für Romantik, Thriller und psychologische Dramen.
+Bindet Lesende stark, weil sie lange auf die Auflösung wartet. Besonders wirksam für Romantik, Thriller und psychologische Dramen.
 
 ### Anwendung
 
@@ -17,7 +17,7 @@ Welcher kleine Schritt treibt die Spannung in dieser Szene voran, ohne sie schon
 
 ### Warnung
 
-Ein Slow Burn ohne regelmäßige kleine Eskalationen stagniert und verliert den Leser.
+Ein Slow Burn ohne regelmäßige kleine Eskalationen stagniert und verliert das Publikum.
 
 ### Passt zu
 

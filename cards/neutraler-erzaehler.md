@@ -4,7 +4,7 @@ Ein Erzähler, der ausschließlich Beobachtbares wie Handlungen, Dialoge und Ges
 
 ### Funktion
 
-Zwingt den Leser zur eigenen Interpretation von Emotionen, erzeugt Kälte und Distanz als Stilmittel und lässt dem Leser viel Raum für eigene Deutung.
+Zwingt Lesende zur eigenen Interpretation von Emotionen, erzeugt Kälte und Distanz als Stilmittel und lässt ihnen viel Raum für eigene Deutung.
 
 ### Anwendung
 
@@ -18,7 +18,7 @@ Was müssen meine Figuren tun und sagen, damit ihr innerer Zustand ohne jede Inn
 
 ### Warnung
 
-Konsequenter Verzicht auf Innenperspektive kann emotionale Distanz erzeugen, die Leser nicht investiert bleiben lässt.
+Konsequenter Verzicht auf Innenperspektive kann emotionale Distanz erzeugen, die das Publikum nicht investiert bleiben lässt.
 
 ### Passt zu
 

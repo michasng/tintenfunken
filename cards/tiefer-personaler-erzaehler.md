@@ -8,7 +8,7 @@ Erzeugt maximale Empathie und Immersion. Jedes beschriebene Objekt sagt etwas ü
 
 ### Anwendung
 
-Erkenne ich in meinem Text noch Formulierungen, die der Autor statt die Figur sagen würde? Wie ersetze ich sie durch die Wahrnehmung meiner Figur?
+Erkenne ich in meinem Text noch Formulierungen, die ich statt meiner Figur sagen würde? Wie ersetze ich sie durch die Wahrnehmung meiner Figur?
 
 ### Beispiele
 

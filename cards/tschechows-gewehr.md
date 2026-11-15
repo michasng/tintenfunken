@@ -4,7 +4,7 @@ Jedes bedeutsam eingeführte Element einer Geschichte muss irgendwann eine Rolle
 
 ### Funktion
 
-Erzeugt ein Gefühl von Dichte und Stimmigkeit: Der Leser spürt, dass die Geschichte durchdacht ist und sich alles zusammenfügt.
+Erzeugt ein Gefühl von Dichte und Stimmigkeit: Das Publikum spürt, dass die Geschichte durchdacht ist und sich alles zusammenfügt.
 
 ### Anwendung
 

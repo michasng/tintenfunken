@@ -4,7 +4,7 @@ Schwächen und Grenzen eines magischen Systems sind interessanter als seine Stä
 
 ### Funktion
 
-Verhindert allmächtige Figuren, erzeugt Dilemma durch Ressourcenknappheit und zwingt den Autor zu kreativem Problemlösen innerhalb des Systems.
+Verhindert allmächtige Figuren, erzeugt Dilemma durch Ressourcenknappheit und zwingt dich zu kreativem Problemlösen innerhalb des Systems.
 
 ### Anwendung
 

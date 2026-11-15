@@ -4,7 +4,7 @@ Eine Figur beginnt mit einer falschen Überzeugung und wird durch die Handlung t
 
 ### Funktion
 
-Erzeugt Tragödie und Sozialkritik. Der Leser sieht das Scheitern kommen und ist trotzdem gefesselt. Das Thema wird durch das Scheitern enthüllt.
+Erzeugt Tragödie und Sozialkritik. Lesende sehen das Scheitern kommen und sind trotzdem gefesselt. Das Thema wird durch das Scheitern enthüllt.
 
 ### Anwendung
 

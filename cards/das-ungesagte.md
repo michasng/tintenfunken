@@ -4,11 +4,11 @@ Das bedeutendste Gesprächselement ist manchmal das, was nicht gesagt wird: die 
 
 ### Funktion
 
-Gibt dem Leser eine aktive Interpretationsaufgabe und erzeugt Spannung durch das Bewusstsein, dass etwas Wichtiges zurückgehalten wird.
+Gibt Lesenden eine aktive Interpretationsaufgabe und erzeugt Spannung durch das Bewusstsein, dass etwas Wichtiges zurückgehalten wird.
 
 ### Anwendung
 
-Welche Aussage in meinem Dialog kann ich in Schweigen oder Themenwechsel verwandeln? Ist das Ungesagte für den Leser trotzdem verständlich?
+Welche Aussage in meinem Dialog kann ich in Schweigen oder Themenwechsel verwandeln? Ist das Ungesagte beim Lesen trotzdem verständlich?
 
 ### Beispiele
 

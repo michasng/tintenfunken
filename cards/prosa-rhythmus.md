@@ -4,7 +4,7 @@ Der Fluss der Sprache, geformt durch Satzlänge, Satzbau und Klang. Gemeint ist 
 
 ### Funktion
 
-Steuert Tempo, Stimmung und emotionale Intensität unterhalb der Handlung. Der Leser spürt Hektik, Ruhe oder Schock, bevor er sie benennen kann.
+Steuert Tempo, Stimmung und emotionale Intensität unterhalb der Handlung. Lesende spüren Hektik, Ruhe oder Schock, bevor sie diese benennen können.
 
 ### Anwendung
 
@@ -18,7 +18,7 @@ Kurze Sätze beschleunigen, lange verlangsamen; harte Konsonanten schärfen, wei
 
 ### Warnung
 
-Zu auffällig gestalteter Rhythmus wirkt gekünstelt: Der Leser hört die Technik statt der Geschichte.
+Zu auffällig gestalteter Rhythmus wirkt gekünstelt: Lesende hören die Technik statt der Geschichte.
 
 ### Passt zu
 

@@ -1,14 +1,14 @@
 ## Sandersons Erstes Gesetz
 
-Der Autor kann Probleme in dem Maße mit Magie lösen, wie der Leser zuvor das System verstanden und Vertrauen in es gefasst hat. Unbekannte Magie löst keine Konflikte glaubwürdig.
+Probleme lassen sich in dem Maße mit Magie lösen, wie Lesende zuvor das System verstanden und Vertrauen in es gefasst haben. Unbekannte Magie löst keine Konflikte glaubwürdig.
 
 ### Funktion
 
-Schützt vor dem Deus-ex-Machina-Vorwurf und zwingt den Autor, Foreshadowing und Exposition der übernatürlichen Elemente sorgfältig zu planen.
+Schützt vor dem Deus-ex-Machina-Vorwurf und zwingt dich, Foreshadowing und Exposition der übernatürlichen Elemente sorgfältig zu planen.
 
 ### Anwendung
 
-Welche magischen Fähigkeiten, die später das Problem lösen, habe ich dem Leser bereits vollständig demonstriert?
+Welche magischen Fähigkeiten, die später das Problem lösen, habe ich dem Publikum bereits vollständig demonstriert?
 
 ### Beispiele
 
@@ -17,7 +17,7 @@ Welche magischen Fähigkeiten, die später das Problem lösen, habe ich dem Lese
 
 ### Warnung
 
-Wird die rettende Fähigkeit zu deutlich angekündigt, löst der Leser das Problem vor der Figur und die Auflösung verliert ihre Spannung.
+Wird die rettende Fähigkeit zu deutlich angekündigt, lösen Lesende das Problem vor der Figur und die Auflösung verliert ihre Spannung.
 
 ### Passt zu
 

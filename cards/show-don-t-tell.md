@@ -1,10 +1,10 @@
 ## Show, don't tell
 
-Charaktereigenschaften, Emotionen und Bedeutung werden nicht benannt, sondern durch Handlung, Dialog, Entscheidungen und Reaktionen sichtbar gemacht. Direkte Charakterisierung (»Er war grausam«) erklärt, indirekte lässt den Leser selbst schlussfolgern.
+Charaktereigenschaften, Emotionen und Bedeutung werden nicht benannt, sondern durch Handlung, Dialog, Entscheidungen und Reaktionen sichtbar gemacht. Direkte Charakterisierung (»Er war grausam«) erklärt, indirekte lässt Lesende selbst schlussfolgern.
 
 ### Funktion
 
-Indirekte Charakterisierung überzeugt, weil der Leser selbst schlussfolgert. Direkte Charakterisierung kann Nebencharaktere effizient einführen.
+Indirekte Charakterisierung überzeugt, weil das Publikum selbst schlussfolgert. Direkte Charakterisierung kann Nebencharaktere effizient einführen.
 
 ### Anwendung
 

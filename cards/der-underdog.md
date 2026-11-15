@@ -4,7 +4,7 @@ Eine Figur oder Gruppe, die gegen übermächtige Gegner, Umstände oder Systeme 
 
 ### Funktion
 
-Aktiviert universelle Empathie, da der Leser naturgemäß für die Schwächeren Partei ergreift.
+Aktiviert universelle Empathie, da Lesende naturgemäß für die Schwächeren Partei ergreifen.
 
 ### Anwendung
 

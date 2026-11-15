@@ -4,11 +4,11 @@ Was eine Figur verliert, wenn sie scheitert. Einsätze können materiell (Leben,
 
 ### Funktion
 
-Ohne klare Einsätze fühlt sich kein Konflikt bedrohlich an. Sie sind der Hebel, mit dem der Autor steuert, wie stark der Leser sich einlässt.
+Ohne klare Einsätze fühlt sich kein Konflikt bedrohlich an. Sie sind der Hebel, mit dem du steuerst, wie stark sich Lesende einlassen.
 
 ### Anwendung
 
-Was steht für meine Figur auf dem Spiel? Hat der Leser verstanden, warum genau das verloren gehen kann?
+Was steht für meine Figur auf dem Spiel? Haben Lesende verstanden, warum genau das verloren gehen kann?
 
 ### Beispiele
 

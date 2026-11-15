@@ -1,6 +1,6 @@
 ## Der Gestaltwandler
 
-Eine Figur, deren Absichten und Loyalitäten für den Helden und den Leser schwer zu durchschauen sind. Sie schwankt zwischen Vertrauen und Bedrohung.
+Eine Figur, deren Absichten und Loyalitäten für den Helden und die Lesenden schwer zu durchschauen sind. Sie schwankt zwischen Vertrauen und Bedrohung.
 
 ### Funktion
 

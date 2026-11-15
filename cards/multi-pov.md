@@ -8,7 +8,7 @@ Erlaubt komplexe, mehrschichtige Handlungsstränge und lässt die Wahrheit erst 
 
 ### Anwendung
 
-Was sieht jede meiner POV-Figuren an einer Schlüsselszene anders? Wie verändert dieses Wissensgefälle die Spannung für den Leser?
+Was sieht jede meiner POV-Figuren an einer Schlüsselszene anders? Wie verändert dieses Wissensgefälle die Spannung beim Lesen?
 
 ### Beispiele
 

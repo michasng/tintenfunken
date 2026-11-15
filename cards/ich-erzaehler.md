@@ -1,6 +1,6 @@
 ## Ich-Erzähler
 
-Die Geschichte wird in der ersten Person erzählt. Der Erzähler ist Figur in der Geschichte und gibt dem Leser direkten Zugang zu einem einzigen Bewusstsein.
+Die Geschichte wird in der ersten Person erzählt. Der Erzähler ist Figur in der Geschichte und gibt Lesenden direkten Zugang zu einem einzigen Bewusstsein.
 
 ### Funktion
 

@@ -4,7 +4,7 @@ Der Mentor des Helden stirbt oder verlässt die Geschichte in einem wichtigen Mo
 
 ### Funktion
 
-Markiert den Übergang vom Lernenden zum Handelnden, erhöht die emotionalen Einsätze und gibt dem Helden einen persönlichen Verlust als Motivation.
+Markiert den Übergang vom Lernen zum Handeln, erhöht die emotionalen Einsätze und gibt dem Helden einen persönlichen Verlust als Motivation.
 
 ### Anwendung
 

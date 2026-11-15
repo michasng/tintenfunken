@@ -4,7 +4,7 @@ Ein einziges, präzise gewähltes Detail, das mehr charakterisiert oder atmosph�
 
 ### Funktion
 
-Maximiert die Effizienz der Prosa. Ein sprechendes Detail gibt dem Leser Raum zur eigenen Vorstellung und vertraut ihm mehr als ausführliche Beschreibung.
+Maximiert die Effizienz der Prosa. Ein sprechendes Detail gibt Lesenden Raum zur eigenen Vorstellung und vertraut ihnen mehr als ausführliche Beschreibung.
 
 ### Anwendung
 

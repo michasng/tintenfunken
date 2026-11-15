@@ -1,10 +1,10 @@
 ## Hard Magic System
 
-Ein übernatürliches System mit klar definierten Regeln, Grenzen und Kosten, die der Autor vollständig offenlegt. Magie funktioniert verlässlich wie ein Naturgesetz.
+Ein übernatürliches System mit klar definierten, offenliegenden Regeln, Grenzen und Kosten. Magie funktioniert verlässlich wie ein Naturgesetz.
 
 ### Funktion
 
-Ermöglicht Rätsel und Problemlösungen innerhalb der Fantasie, da der Leser die Regeln kennt und mitdenken kann. Baut Vertrauen durch Konsistenz auf.
+Ermöglicht Rätsel und Problemlösungen innerhalb der Fantasie, da Lesende die Regeln kennen und mitdenken können. Baut Vertrauen durch Konsistenz auf.
 
 ### Anwendung
 

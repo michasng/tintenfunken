@@ -1,6 +1,6 @@
 ## Der Mentor
 
-Eine erfahrene Figur, die dem Helden Wissen, Werkzeuge oder Motivation mitgibt. Er verkörpert die höhere Weisheit, die der Held noch erwerben muss.
+Eine erfahrene Figur, die dem Helden Wissen, Werkzeuge oder Motivation mitgibt. Sie verkörpert die höhere Weisheit, die der Held noch erwerben muss.
 
 ### Funktion
 

@@ -17,7 +17,7 @@ Welche Distanz braucht diese Szene? Welcher Wechsel würde die emotionale Wirkun
 
 ### Warnung
 
-Zu häufiges Wechseln der Distanz innerhalb einer Szene (»Head-Hopping«) verwirrt den Leser.
+Zu häufiges Wechseln der Distanz innerhalb einer Szene (»Head-Hopping«) verwirrt Lesende.
 
 ### Passt zu
 

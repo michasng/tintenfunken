@@ -18,7 +18,7 @@ Was ist die schlimmste oder interessanteste mögliche Situation, in der ich mein
 
 ### Warnung
 
-Zu viele Cliffhanger ohne Auflösung erzeugen Leser-Frustration statt Spannung.
+Zu viele Cliffhanger ohne Auflösung erzeugen Frust beim Lesen statt Spannung.
 
 ### Passt zu
 

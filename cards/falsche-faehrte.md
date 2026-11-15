@@ -1,14 +1,14 @@
 ## Falsche Fährte (Red Herring)
 
-Ein irreführendes Element, das den Leser und die Figuren absichtlich in eine falsche Richtung lenkt, um eine Enthüllung vorzubereiten.
+Ein irreführendes Element, das Lesende und Figuren absichtlich in eine falsche Richtung lenkt, um eine Enthüllung vorzubereiten.
 
 ### Funktion
 
-Hält die Spannung aufrecht, belohnt aufmerksame Leser im Nachhinein und ermöglicht überraschende Wendungen, die im Rückblick logisch erscheinen.
+Hält die Spannung aufrecht, belohnt aufmerksame Lesende im Nachhinein und ermöglicht überraschende Wendungen, die im Rückblick logisch erscheinen.
 
 ### Anwendung
 
-Welchen Verdächtigen, Hinweis oder scheinbaren Zusammenhang kann ich einbauen, der vom wahren Ergebnis ablenkt, ohne den Leser zu betrügen?
+Welchen Verdächtigen, Hinweis oder scheinbaren Zusammenhang kann ich einbauen, der vom wahren Ergebnis ablenkt, ohne Lesende zu betrügen?
 
 ### Beispiele
 

@@ -4,7 +4,7 @@ Der Hauptkonflikt liegt im Innern der Figur: innere Widersprüche, moralische Di
 
 ### Funktion
 
-Trifft den Leser emotional am tiefsten und ist das Fundament jeder ernsthaften Charakterentwicklung. Fast jede bedeutende Geschichte trägt ihn als zweiten Konflikt in sich.
+Trifft Lesende emotional am tiefsten und ist das Fundament jeder ernsthaften Charakterentwicklung. Fast jede bedeutende Geschichte trägt ihn als zweiten Konflikt in sich.
 
 ### Anwendung
 

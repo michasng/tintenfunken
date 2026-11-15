@@ -1,6 +1,6 @@
 ## Das Eisberg-Prinzip
 
-Der Autor baut mehr Weltwissen auf als jemals explizit in der Geschichte erscheint. Die sichtbare Geschichte trägt auf einem gewaltigen, unsichtbaren Fundament.
+Baue mehr Weltwissen auf als jemals explizit in der Geschichte erscheint. Die sichtbare Geschichte trägt auf einem gewaltigen, unsichtbaren Fundament.
 
 ### Funktion
 
@@ -18,7 +18,7 @@ Welche Aspekte meiner Welt kenne ich detailliert, ohne sie je explizit zu erklä
 
 ### Warnung
 
-Der Eisberg darf hohl sein: Der Leser muss nur glauben, dass unter der Oberfläche mehr liegt. Details und Andeutungen sollten stimmig sein.
+Der Eisberg darf hohl sein: Lesende müssen nur glauben, dass unter der Oberfläche mehr liegt. Details und Andeutungen sollten stimmig sein.
 
 ### Passt zu
 

@@ -1,10 +1,10 @@
 ## Der Herold
 
-Eine Figur oder ein Ereignis, das den Ruf zum Abenteuer überbringt und Wandel ankündigt. Er markiert den Beginn einer neuen Phase.
+Eine Figur oder ein Ereignis, das den Ruf zum Abenteuer überbringt und Wandel ankündigt. Dies markiert den Beginn einer neuen Phase.
 
 ### Funktion
 
-Setzt die Handlung in Gang und macht dem Protagonisten und dem Leser klar, dass die gewohnte Welt sich verändert hat oder verändern wird.
+Setzt die Handlung in Gang und macht dem Protagonisten und den Lesenden klar, dass die gewohnte Welt sich verändert hat oder verändern wird.
 
 ### Anwendung
 

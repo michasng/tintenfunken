@@ -4,11 +4,11 @@ Ein Schema für Drehbücher und Romane in 15 Beats: Opening Image, Theme Stated,
 
 ### Funktion
 
-Gibt Autoren eine konkrete Checkliste für Pacing und Struktur und hilft, emotionale Leerstellen im Entwurf frühzeitig zu erkennen.
+Gibt dir eine konkrete Checkliste für Pacing und Struktur und hilft, emotionale Leerstellen im Entwurf frühzeitig zu erkennen.
 
 ### Anwendung
 
-Welcher Beat fehlt in meinem Entwurf oder kommt zu früh? Gibt es früh einen Moment, in dem meine Figur etwas Gutes tut und so die Sympathie des Lesers gewinnt, wie beim namensgebenden Retten der Katze?
+Welcher Beat fehlt in meinem Entwurf oder kommt zu früh? Gibt es früh einen Moment, in dem meine Figur etwas Gutes tut und so die Sympathie des Publikums gewinnt, wie beim namensgebenden Retten der Katze?
 
 ### Beispiele
 

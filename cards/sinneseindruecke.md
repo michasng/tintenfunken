@@ -4,7 +4,7 @@ Die bewusste Nutzung verschiedener Sinne, nicht nur des Sehens, zur Beschreibung
 
 ### Funktion
 
-Sinneseindrücke verankern den Leser in der Szene und ziehen ihn hinein, indem sie Sinnesgedächtnis und Assoziationen wecken.
+Sinneseindrücke verankern Lesende in der Szene und ziehen sie hinein, indem sie Sinnesgedächtnis und Assoziationen wecken.
 
 ### Anwendung
 
