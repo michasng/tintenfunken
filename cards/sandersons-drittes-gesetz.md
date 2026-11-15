@@ -4,7 +4,7 @@ Erweitere das Bestehende, bevor du Neues hinzufügst. Jedes neue übernatürlich
 
 ### Funktion
 
-Verhindert, dass die Welt immer weiter ausufert, statt tiefer zu werden, und hält das Worldbuilding fokussiert. Erzeugt das Gefühl einer kohärenten, organisch gewachsenen Welt.
+Lässt die Welt in die Tiefe statt in die Breite wachsen. So wirkt sie kohärent und organisch gewachsen.
 
 ### Anwendung
 
@@ -17,7 +17,7 @@ Welche Eigenschaft meines bestehenden Systems habe ich noch nicht vollständig a
 
 ### Warnung
 
-Ein System, das immer weiter ausgebaut wird, bis es jedes Problem lösen kann, verliert seine Grenzen und damit seine Spannung.
+Ein System, das immer weiter ausgebaut wird, bis es jedes Problem löst, erzeugt keine Spannung.
 
 ### Passt zu
 
