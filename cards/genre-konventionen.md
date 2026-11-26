@@ -24,6 +24,7 @@ Eine Geschichte, die jede Konvention erfüllt, kann vorhersehbar und austauschba
 - [Ton](ton.md)
 - [Moralische Prämisse](moralische-praemisse.md)
 - [Thematische Frage](thematische-frage.md)
+- [Promise](promise.md)
 
 ### Bild
 

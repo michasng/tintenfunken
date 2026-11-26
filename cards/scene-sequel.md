@@ -19,6 +19,7 @@ Was entscheidet meine Figur am Ende der Reaktionsphase, das die nächste Szene m
 
 - [Szenenziel & Hindernisse](szenenziel-hindernisse.md)
 - [Innere vs. äußere Reise](innere-vs-aeussere-reise.md)
+- [Ja, aber / Nein, und](ja-aber-nein-und.md)
 
 ### Quellen
 

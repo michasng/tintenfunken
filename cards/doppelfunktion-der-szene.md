@@ -23,6 +23,7 @@ Eine Szene, die zu viele Funktionen erfüllt, verliert ihren Fokus. Eine Funktio
 
 - [Szenenziel & Hindernisse](szenenziel-hindernisse.md)
 - [Leitmotiv](leitmotiv.md)
+- [Nebenhandlung (Subplot)](nebenhandlung.md)
 
 ### Bild
 

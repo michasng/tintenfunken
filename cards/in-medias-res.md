@@ -24,6 +24,7 @@ Zu wenig Orientierung zu Beginn kann Lesende verwirren statt fesseln.
 
 - [Rückblende](rueckblende.md)
 - [Rahmenerzählung](rahmenerzaehlung.md)
+- [Promise](promise.md)
 
 ### Bild
 

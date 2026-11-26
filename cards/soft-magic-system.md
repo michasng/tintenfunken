@@ -24,6 +24,7 @@ Ein zu weiches System kann keine Konflikte lösen, ohne sich wie Deus ex Machina
 
 - [Sandersons Erstes Gesetz](sandersons-erstes-gesetz.md)
 - [Figur vs. Übernatürliches](figur-vs-uebernatuerliches.md)
+- [Sandersons Nulltes Gesetz](sandersons-nulltes-gesetz.md)
 
 ### Quellen
 

@@ -25,6 +25,7 @@ Der Tod des Mentors wirkt billig, wenn er kein Echo in der weiteren Handlung hat
 
 - [Der Mentor](der-mentor.md)
 - [Midpoint-Reversal](midpoint-reversal.md)
+- [Tiefpunkt (All Is Lost)](tiefpunkt.md)
 
 ### Bild
 

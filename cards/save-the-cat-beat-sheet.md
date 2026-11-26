@@ -24,6 +24,8 @@ Das Schema kann bei zu enger Anwendung auf Literatur zu formelhaftem Schreiben v
 
 - [3-Akt-Struktur](3-akt-struktur.md)
 - [Midpoint-Reversal](midpoint-reversal.md)
+- [Nebenhandlung (Subplot)](nebenhandlung.md)
+- [Tiefpunkt (All Is Lost)](tiefpunkt.md)
 
 ### Quellen
 

@@ -20,6 +20,7 @@ Welche Entscheidung hat meine Kontrastfigur getroffen, die mein Protagonist nich
 
 - [Der Schatten](der-schatten.md)
 - [Gegen-Thema](gegen-thema.md)
+- [Das warnende Beispiel](das-warnende-beispiel.md)
 
 ### Bild
 
