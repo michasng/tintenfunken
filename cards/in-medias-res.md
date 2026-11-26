@@ -28,4 +28,4 @@ Zu wenig Orientierung zu Beginn kann Lesende verwirren statt fesseln.
 
 ### Bild
 
-![a figure frozen mid-leap between two rooftops above a dark city](../public/artworks/in-medias-res.png)
+![a person mid-jump between rooftops](../public/artworks/in-medias-res.png)
