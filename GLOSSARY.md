@@ -81,6 +81,10 @@ How content is arranged on a Visual representation.
 **Page layout**:
 How Visual representations are arranged on the A4 sheets for printing.
 
+**Registration mark** (German: _Passkreuz_):
+A small cross printed at each corner of a sheet. Matching Front and Back marks show whether both sides align when duplex printing.
+_Avoid_: Crop mark
+
 **Overview** (German: _Übersicht_):
 The view that shows the whole Deck at a glance, each Card as a miniature of its Front in Index order, or of its Back when the Overview is flipped; selecting one opens it in the Preview.
 _Avoid_: Gallery, grid, index (Index is the `cards.md` file)

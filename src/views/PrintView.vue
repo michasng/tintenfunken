@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import CardBack from '@/components/CardBack.vue'
 import CardFront from '@/components/CardFront.vue'
+import PrintRegistrationMarks from '@/components/PrintRegistrationMarks.vue'
 import { useDeck } from '@/composables/useDeck'
 import { usePrintSettings } from '@/composables/usePrintSettings'
 import { layoutPages } from '@/domain/layoutPages'
@@ -44,6 +45,7 @@ const sheetLabel = (kind: PageItemKind, sheetNumber: number, sheetCount: number)
         :data-label="sheetLabel(item.kind, item.sheetNumber, item.sheetCount)"
         class="relative grid h-[297mm] w-[210mm] shrink-0 grid-cols-[89mm_89mm] grid-rows-[140mm_140mm] content-center justify-center gap-[5mm] bg-white break-after-page shadow-[0_2px_6px_rgba(0,0,0,.45),0_10px_32px_rgba(0,0,0,.45)] before:absolute before:bottom-[calc(100%+5px)] before:left-0 before:text-[0.58rem] before:tracking-[0.2em] before:whitespace-nowrap before:text-[#555] before:uppercase before:content-[attr(data-label)] print:shadow-none print:before:hidden"
       >
+        <PrintRegistrationMarks />
         <div
           v-for="(card, slotIndex) in item.slots"
           :key="slotIndex"
